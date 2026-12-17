@@ -646,7 +646,7 @@ flowchart TD
 | `Review\Pending\<ReviewID>\<source file>` | The per-document PDF or image. `ReviewID` = `<RunID>_<FileStem>_<DocIndex>`. |
 | `extracted.json` | `%Rec%` and `%Lines%` exactly as extracted |
 | `corrections.csv` | One row per header field and per line-item value: `Field, Extracted, Corrected, Issue`. The `Issue` column lists the failed rules for that field. Line-item fields are named `LINE.<n>.<Column>`, e.g. `LINE.2.WeightLbs`. To add a missing line, add rows `LINE.4.Pieces`, `LINE.4.PackageType` and so on. |
-| `%HandoffDir%\review-queue\<ReviewID>.json` | Summary for the digest: ReviewID, SourceFile, BOLNumber, CarrierProfile, failed rules, the local folder path |
+| `%HandoffDir%\review-queue\<ReviewID>.json` | Summary for the digest: ReviewID, SourceFile, BOLNumber, CarrierProfile, failed rules (structured and as one text field), the local folder path. Exact shape: [`HANDOFF.md`](HANDOFF.md) section 3. |
 
 And appends one row per issue to `Logs\review_log_<yyyyMM>.csv`:
 `Timestamp, RunID, ReviewID, SourceFile, DocIndex, BOLNumber, CarrierProfile, RuleID, Field, Severity, Message, ExtractedValue, PatternIDs, PatternVersion`.

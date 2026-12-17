@@ -26,6 +26,7 @@ All 49 documents that passed validation automatically were 100% correct. Every e
 
 | Path | What it is |
 |---|---|
+| [`docs/HANDOFF.md`](docs/HANDOFF.md) | **Start here to build it**: build order, checks per phase, values that must match between components |
 | [`docs/BUILD-GUIDE.md`](docs/BUILD-GUIDE.md) | **Step-by-step build guide**: every flow action, the workbook, validation, review, SharePoint, testing, limitations, upgrade path |
 | [`docs/DESIGN-DECISIONS.md`](docs/DESIGN-DECISIONS.md) | Design record by category: component (C4), data, module, logic, naming |
 | [`docs/PATTERNS.md`](docs/PATTERNS.md) | Every starter pattern and rule, generated from the workbook |
@@ -45,7 +46,7 @@ python generator/generate_bols.py --base-date 2026-12-15
 python tools/reference_extractor.py --run-date 2026-12-17
 ```
 
-To build the tool itself, follow [`docs/BUILD-GUIDE.md`](docs/BUILD-GUIDE.md).
+To build the tool itself, start with [`docs/HANDOFF.md`](docs/HANDOFF.md); it sequences [`docs/BUILD-GUIDE.md`](docs/BUILD-GUIDE.md).
 
 ## Data notice
 
